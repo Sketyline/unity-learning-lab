@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 575756401d26b0c458cdb6e0128c7719
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cellPrefab: {instanceID: 0}
+  - item: {instanceID: 0}
+  - shop: {instanceID: 0}
+  - boss: {instanceID: 0}
+  - secret: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
