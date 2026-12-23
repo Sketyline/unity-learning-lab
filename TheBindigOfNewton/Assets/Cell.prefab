@@ -46,9 +46,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5f23168e85e49c84bbc837fb3e417d2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cell
+  roomShape: 0
   index: 0
   value: 0
   spriteRenderer: {fileID: 2108733683024334207}
+  roomSprite: {fileID: 481712276765101083}
 --- !u!212 &481712276765101083
 SpriteRenderer:
   serializedVersion: 3
